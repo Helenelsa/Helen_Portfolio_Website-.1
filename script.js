@@ -241,12 +241,12 @@ document.addEventListener('DOMContentLoaded', () => {
      9. CV DOWNLOAD BUTTON
   ---------------------------------------------------------- */
   const cvBtn = document.getElementById('cvDlBtn');
-  if (cvBtn) {
-    cvBtn.addEventListener('click', () => {
-      // Replace with: window.open('helen-elsa-cv.pdf', '_blank');
-      alert('📄 CV Download\n\nReplace this with:\nwindow.open("helen-elsa-cv.pdf", "_blank")');
-    });
-  }
+if (cvBtn) {
+  cvBtn.addEventListener('click', () => {
+    // Open the PDF in a new tab
+    window.open('Helen_CV.pdf', '_blank');
+  });
+}
 
 
   /* ----------------------------------------------------------
